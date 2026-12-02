@@ -176,17 +176,18 @@
       <h2>2. Planul Gratuit (FREE) vs. Abonamentul SmartPFA PRO</h2>
       <p>SmartPFA Lite utilizează un model transparent cu două niveluri:</p>
       <ul>
-        <li><strong>Planul FREE (gratuit, cu reclame Google AdMob):</strong> Oferă acces la toate modulele de evidență contabilă (RJIP, Registrul-Inventar, Facturare &amp; e-Factura XML UBL 2.1, Calcul Taxe &amp; D212, Jurnale TVA, Export PDF/CSV/Excel, Asistent Fiscal AI Offline și Online BYOK), cu următoarele limite de utilizare:
+        <li><strong>Planul FREE (gratuit, cu reclame Google AdMob):</strong> Oferă acces la toate modulele de evidență contabilă (RJIP, Registrul-Inventar, Facturare &amp; e-Factura XML UBL 2.1, Calcul Taxe &amp; D212, Registrul de Evidență Fiscală — RFE, Jurnale TVA D300, Export PDF/CSV/Excel/JSON, Asistent Fiscal AI Offline și Online BYOK), cu următoarele reguli și limite de utilizare:
           <ul>
-            <li>Maximum <strong>10 documente nou-create pe lună calendaristică</strong> (facturi emise, înregistrări RJIP manuale și articole nou-adăugate în Registrul-Inventar, inclusiv pe profilul demonstrativ). Editarea sau ștergerea documentelor existente și tranzacțiile generate automat la încasarea facturilor nu consumă cota lunară.</li>
-            <li>Maximum <strong>1 profil PFA real activ</strong> (pe lângă profilul demonstrativ).</li>
+            <li><strong>Un singur profil activ la un moment dat:</strong> fie profilul demonstrativ („Popescu Ion PFA”, cu datele de identificare ale profilului și clientul unic <code>CLIENT EXEMPLU SRL</code> blocate la editare, dar cu <strong>documente de test nelimitate</strong>), fie <strong>1 profil PFA real</strong>.</li>
+            <li><strong>Maximum 10 documente nou-create pe lună calendaristică pe profilul real</strong> (facturi, înregistrări RJIP manuale și articole nou-adăugate în Registrul-Inventar). Editarea sau ștergerea documentelor existente și tranzacțiile generate automat la încasarea facturilor nu consumă cota lunară.</li>
+            <li><strong>Tranziția Demo &harr; Real:</strong> Crearea primului profil PFA real șterge automat profilul demonstrativ și datele sale fictive, astfel încât contorul pornește de la <code>0 / 10</code>. Reîncărcarea ulterioară a profilului demonstrativ prin <code>Setări &rarr; Încarcă date demonstrative</code> în planul FREE șterge definitiv profilul real și datele aferente numai după confirmarea explicită a utilizatorului.</li>
           </ul>
         </li>
         <li><strong>Abonamentul SmartPFA PRO (Lunar sau Anual auto-reînnoibil):</strong>
           <ul>
             <li><strong>Plan Lunar</strong> (<code>smartpfa_pro_monthly</code>) &mdash; reînnoire automată lunară.</li>
             <li><strong>Plan Anual</strong> (<code>smartpfa_pro_annual</code>) &mdash; reînnoire automată anuală cu tarif preferențial afișat dinamic în aplicație.</li>
-            <li>Deblochează: <strong>documente lunare nelimitate</strong>, <strong>suport multiprofil</strong> (număr nelimitat de profiluri PFA), <strong>actualizări legislative fiscale continue</strong> pentru România și <strong>eliminarea completă a reclamelor</strong>.</li>
+            <li>Deblochează: <strong>documente lunare nelimitate</strong>, <strong>suport multiprofil</strong> (număr nelimitat de profiluri PFA reale, care pot coexista și cu profilul demonstrativ restaurat ulterior din <code>Setări &rarr; Încarcă date demonstrative</code>), <strong>actualizări ale parametrilor și regulilor fiscale publicate de dezvoltator</strong> pentru România și <strong>eliminarea completă a reclamelor</strong>.</li>
           </ul>
         </li>
       </ul>
@@ -195,7 +196,7 @@
     <section id="subscriptions">
       <h2>3. Condiții de Abonare, Reînnoire Automată, Anulare &amp; Rambursări</h2>
       <ul>
-        <li><strong>Procesarea plății:</strong> Plata abonamentului este percepută exclusiv prin contul dvs. <strong>Apple ID (App Store)</strong> sau <strong>Google Play</strong> la confirmarea achiziției. Dezvoltatorul nu colectează și nu stochează date de card bancar.</li>
+        <li><strong>Procesarea plății &amp; sincronizarea stării:</strong> Plata abonamentului este percepută exclusiv prin contul dvs. <strong>Apple ID (App Store / StoreKit 2)</strong> sau <strong>Google Play</strong> la confirmarea achiziției. Starea abonamentului activ este sincronizată silențios la pornire cu magazinul platformei (cu o fereastră de grație offline de 24 de ore după expirare pentru utilizare fără conexiune la internet). Dezvoltatorul nu colectează și nu stochează date de card bancar.</li>
         <li><strong>Perioada de probă gratuită (dacă este oferită):</strong> Dacă magazinul oficial afișează o ofertă de probă gratuită pentru un plan PRO, abonamentul continuă automat la tariful standard după încheierea perioadei de probă dacă nu este anulat anterior. Orice porțiune neutilizată dintr-o perioadă de probă gratuită expiră în momentul confirmării unui abonament plătit.</li>
         <li><strong>Reînnoire automată &amp; termen de anulare (24 de ore):</strong> Abonamentul se reînnoiește automat la sfârșitul fiecărei perioade (lunară sau anuală), cu excepția cazului în care reînnoirea automată este dezactivată cu <strong>cel puțin 24 de ore înainte de sfârșitul perioadei curente</strong>. Contul Apple sau Google Play va fi debitat pentru reînnoire în ultimele 24 de ore anterioare expirării perioadei active.</li>
         <li><strong>Gestionare și anulare:</strong> Puteți gestiona sau anula abonamentul oricând după achiziție din configurările contului dvs. oficial:
@@ -204,7 +205,7 @@
             <li>Android / Google Play: <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">Google Play &rarr; Plăți și abonamente</a>.</li>
           </ul>
         </li>
-        <li><strong>Restaurare pe alt dispozitiv:</strong> Un abonament activ poate fi restaurat gratuit din aplicație prin butonul <em>„Restaurează achizițiile”</em> (folosind același cont Apple ID sau Google Play).</li>
+        <li><strong>Restaurare pe alt dispozitiv:</strong> Un abonament activ poate fi restaurat gratuit oricând din aplicație (folosind același cont Apple ID sau Google Play) prin butonul <em>„Restaurează achizițiile”</em> accesibil din <strong>Meniu lateral (sau bara laterală pe tabletă) &rarr; eticheta FREE / PRO &rarr; Restaurează achizițiile</strong> sau din <strong>Meniu lateral &rarr; Informații Legale &rarr; Abonament PRO / Restaurare achiziții</strong>.</li>
         <li><strong>Rambursări:</strong> Solicitările de rambursare sunt gestionate exclusiv de Apple (<a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>) sau de Google Play conform politicilor oficiale ale fiecărei platforme.</li>
       </ul>
     </section>
@@ -212,8 +213,8 @@
     <section>
       <h2>4. Stocare Locală &amp; Responsabilitatea pentru Copii de Siguranță</h2>
       <ul>
-        <li>SmartPFA Lite funcționează prioritar offline și stochează baza de date contabilă (<code>smartpfa.db</code>) exclusiv local pe dispozitivul utilizatorului. Dezvoltatorul nu păstrează copii ale datelor dvs. pe servere proprii și nu poate recupera date șterse ca urmare a dezinstalării aplicației, defectării telefonului sau resetării datelor.</li>
-        <li>Aveți responsabilitatea de a exporta periodic copii de siguranță (<code>Setări &rarr; Distribuie Backup (.db)</code>) și documentele contabile în format PDF/CSV/XML într-un spațiu extern securizat.</li>
+        <li>SmartPFA Lite funcționează prioritar offline și stochează baza de date contabilă (<code>smartpfa.db</code>) exclusiv local pe dispozitivul utilizatorului (cu backupul automat în cloud dezactivat pe Android prin <code>allowBackup="false"</code>). Dezvoltatorul nu păstrează copii ale datelor dvs. pe servere proprii și nu poate recupera date șterse ca urmare a dezinstalării aplicației, defectării telefonului sau resetării datelor.</li>
+        <li>Aveți responsabilitatea de a exporta periodic copii de siguranță necriptate (<code>Setări &rarr; Distribuie Backup (.db)</code>) și documentele contabile în format PDF/CSV/JSON/XML într-un spațiu extern securizat.</li>
       </ul>
     </section>
 
@@ -223,15 +224,27 @@
         <p><strong>Avertisment:</strong> SmartPFA Lite este o aplicație independentă și <strong>nu este afiliată, aprobată sau susținută</strong> de ANAF, Ministerul Finanțelor, ONRC sau BNR.</p>
       </div>
       <ul>
-        <li><strong>Caracter informativ:</strong> Calculatoarele fiscale (Impozit pe venit, CAS, CASS, TVA, amortizare), rapoartele D212 și răspunsurile Asistentului Fiscal AI (inclusiv modul online opțional BYOK cu cheie proprie Gemini/OpenAI) au exclusiv rol informativ și organizatoric.</li>
-        <li><strong>Nu înlocuiește consultanța de specialitate:</strong> Utilizarea aplicației nu înlocuiește consultanța unui expert contabil (CECCAR) sau a unui consultant fiscal autorizat (CCF). Utilizatorul poartă întreaga răspundere legală pentru verificarea finală a fișierelor XML RO e-Factura, a registrelor obligatorii și a declarațiilor depuse la autoritățile fiscale.</li>
+        <li><strong>Scop și public-țintă:</strong> SmartPFA Lite este concepută ca un instrument individual de contabilitate de buzunar pentru <strong>PFA fără angajați, sistem real / partidă simplă OMFP nr. 170/2015, neplătitor și plătitor de TVA, fără normă de venit și fără registru-inventar în partidă dublă</strong> (acoperind anii fiscali <strong>2024–2030</strong>) — nu ca un birou de contabilitate.</li>
+        <li><strong>Caracter informativ:</strong> Calculatoarele fiscale (Impozit pe venit, CAS, CASS, TVA, amortizare), Registrul de Evidență Fiscală (RFE), rapoartele D212 și răspunsurile Asistentului Fiscal AI (inclusiv modul online opțional BYOK cu cheie proprie Gemini/OpenAI) au exclusiv rol orientativ, informativ și organizatoric.</li>
+        <li><strong>Nu înlocuiește consultanța de specialitate:</strong> Utilizarea aplicației nu înlocuiește serviciile unui birou de contabilitate, ale unui expert contabil (CECCAR) sau ale unui consultant fiscal autorizat (CCF). Utilizatorul poartă întreaga răspundere legală pentru verificarea finală a fișierelor XML RO e-Factura, a registrelor și a declarațiilor depuse la autoritățile fiscale; aplicația și dezvoltatorul nu își asumă responsabilitatea pentru declarațiile depuse.</li>
+      </ul>
+    </section>
+
+    <section id="liability">
+      <h2>6. Furnizare „Ca Atare” &amp; Limitarea Răspunderii</h2>
+      <ul>
+        <li><strong>Dezvoltator independent:</strong> Aplicația SmartPFA Lite este dezvoltată și publicată de un dezvoltator software independent (DMȘ).</li>
+        <li><strong>Furnizare „ca atare” (în forma existentă):</strong> Aplicația și toate calculele, rapoartele, exporturile (PDF, CSV, Excel, JSON, XML RO e-Factura) și răspunsurile Asistentului AI sunt oferite „ca atare” și „în limita disponibilității”, fără garanții exprese sau implicite privind lipsa totală a erorilor software, funcționarea neîntreruptă, disponibilitatea serviciilor externe (ANAF, BNR, ONRC) sau actualizarea instantanee la modificări legislative de ultim moment.</li>
+        <li><strong>Excluderea daunelor indirecte și a penalităților fiscale:</strong> În măsura maximă permisă de legea aplicabilă, dezvoltatorul nu răspunde în nicio situație pentru decizii de impunere, diferențe de taxe, amenzi contravenționale sau fiscale, dobânzi, penalități de întârziere, pierderi de venit sau profit, întreruperea activității, pierderea datelor stocate local ori orice alte daune indirecte sau consecvente rezultate din utilizarea, interpretarea sau imposibilitatea utilizării aplicației.</li>
+        <li><strong>Plafon maxim de răspundere:</strong> În măsura maximă permisă de legislația aplicabilă (inclusiv normele imperative de protecție a consumatorilor din România și Uniunea Europeană care nu pot fi excluse prin contract), răspunderea totală cumulată a dezvoltatorului față de utilizator pentru orice pretenție, acțiune sau prejudiciu legat de aplicație este limitată la suma plătită efectiv de utilizator pentru abonamentul SmartPFA PRO în ultimele 12 luni anterioare producerii evenimentului invocat (sau 0 RON în cazul utilizării planului gratuit FREE).</li>
       </ul>
     </section>
 
     <section>
-      <h2>6. Proprietate Intelectuală &amp; Contact</h2>
+      <h2>7. Proprietate Intelectuală, Lege Aplicabilă &amp; Contact</h2>
       <ul>
         <li>Codul sursă, designul, structura aplicației și marca <strong>SmartPFA Lite</strong> aparțin dezvoltatorului (DMȘ) și sunt protejate de legislația privind drepturile de autor.</li>
+        <li><strong>Lege aplicabilă:</strong> Acești Termeni de Utilizare sunt guvernați de legislația din România, fără a aduce atingere drepturilor imperative ale consumatorilor aplicabile în statul de reședință din Uniunea Europeană.</li>
         <li>Pentru suport tehnic, întrebări privind abonamentele sau notificări juridice, accesați <a href="privacy.html#support">formularul public de suport</a>.</li>
       </ul>
     </section>
