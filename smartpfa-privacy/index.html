@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Politica de Confidențialitate, Termeni &amp; Suport - SmartPFA Lite</title>
-  <meta name="description" content="Politica de confidențialitate (GDPR, Apple App Store &amp; Google Play), termenii de utilizare și formularul public de suport pentru SmartPFA Lite — versiunea de buzunar pentru contabilitatea în partidă simplă (PFA) din România (stocare exclusiv locală).">
+  <meta name="description" content="Politica de confidențialitate (GDPR), termenii de utilizare și formularul public de suport pentru SmartPFA Lite — versiunea de buzunar pentru evidența contabilă în partidă simplă a PFA fără angajați din România (stocare exclusiv locală).">
   <style>
     :root {
       --bg: #0f172a;
@@ -246,38 +246,39 @@
         <a href="index.html">Acasă</a>
         <a href="privacy.html">Politica de Confidențialitate</a>
         <a href="terms.html">Termeni de Utilizare (EULA)</a>
-        <a href="#apple-privacy">Transparență Apple App Privacy, Data Safety &amp; ATT</a>
+        <a href="#data-transparency">Transparența Datelor &amp; Publicitate</a>
         <a href="#support">Asistență &amp; Suport</a>
       </div>
     </header>
 
-    <!-- 1. STOCARE EXCLUSIV LOCALĂ & GDPR -->
+    <!-- 1. SCOP, PUBLIC-ȚINTĂ, STOCARE EXCLUSIV LOCALĂ & GDPR -->
     <section>
-      <h2>1. Angajamentul Privind Confidențialitatea (Stocare Exclusiv Locală &amp; GDPR)</h2>
-      <p>Aplicația mobilă <strong>SmartPFA Lite</strong> — versiunea de buzunar, cu funcționare prioritar offline — a fost proiectată pe principiul <em>„Confidențialitate prin design”</em> pentru evidența contabilă în partidă simplă a Persoanelor Fizice Autorizate (PFA) fără angajați din România (sistem real, neplătitor și plătitor de TVA), acoperind anii fiscali <strong>2024–2030</strong> pe baza regulilor Codului Fiscal actualizat (2024–2026).</p>
+      <h2>1. Scopul Aplicației &amp; Angajamentul Privind Confidențialitatea (Stocare Exclusiv Locală &amp; GDPR)</h2>
+      <p>Aplicația mobilă <strong>SmartPFA Lite</strong> este versiunea de buzunar, cu funcționare prioritar offline, a SmartPFA, concepută pentru <strong>PFA fără angajați, sistem real / partidă simplă OMFP nr. 170/2015, neplătitor și plătitor de TVA, fără normă de venit și fără registru-inventar în partidă dublă</strong>, acoperind anii fiscali <strong>2024–2030</strong>.</p>
+      <p><strong>Scopul aplicației:</strong> SmartPFA Lite simplifică evidența contabilă zilnică în partidă simplă (sistem real), oferind Registrul-Jurnal de Încasări și Plăți (RJIP), Registrul-Inventar, facturare cu generare XML RO e-Factura, jurnale de TVA (estimare D300), calcule orientative de deductibilitate, amortizare și taxe anuale (Impozit pe venit, CAS, CASS), Registrul de Evidență Fiscală (RFE) și o sinteză orientativă pentru Declarația Unică D212, pe baza regulilor din Codul Fiscal al României și OMFP nr. 170/2015. Aplicația a fost proiectată pe principiul <em>„Confidențialitate prin design”</em>:</p>
       <ul>
-        <li><strong>Stocare 100% locală (exclusiv pe dispozitiv):</strong> Toate datele introduse de utilizator — tranzacțiile din Registrul-Jurnal de Încasări și Plăți (RJIP), facturile, catalogul de clienți, Registrul-Inventar, profilul fiscal PFA (CNP, CUI, adresă, coduri CAEN, IBAN) și fișierele de backup — sunt salvate <strong>exclusiv pe dispozitivul dumneavoastră</strong> în baza de date locală SQLite (<code>smartpfa.db</code>). Pe Android, backupul automat în cloud al sistemului este dezactivat explicit (<code>allowBackup="false"</code>), păstrând datele strict local.</li>
-        <li><strong>Stocare criptată a secretelor:</strong> Cheile API opționale (BYOK) și starea abonamentului sunt protejate prin criptare în spațiul securizat nativ al sistemului de operare (<strong>Apple iOS Keychain</strong> / <strong>Android Keystore — EncryptedSharedPreferences</strong>).</li>
-        <li><strong>Zero conturi &amp; zero servere proprii:</strong> Aplicația nu necesită crearea unui cont, nu solicită autentificare și <strong>nu colectează, nu transmite și nu comercializează</strong> datele dumneavoastră contabile sau personale pe servere proprii ale dezvoltatorului.</li>
+        <li><strong>Stocare 100% locală (exclusiv pe dispozitiv):</strong> Toate datele pe care le introduci — tranzacțiile din RJIP, facturile, catalogul de clienți, Registrul-Inventar, profilul fiscal PFA (CNP, CUI, adresă, coduri CAEN, IBAN) și fișierele de backup — sunt salvate <strong>exclusiv pe dispozitivul tău</strong>, în baza de date locală SQLite (<code>smartpfa.db</code>). Aplicația nu sincronizează aceste date cu servere sau servicii cloud ale dezvoltatorului.</li>
+        <li><strong>Stocare criptată a secretelor:</strong> Cheile API opționale (BYOK) și starea abonamentului sunt protejate prin criptare în spațiul de stocare securizat oferit de sistemul de operare al dispozitivului.</li>
+        <li><strong>Zero conturi &amp; zero servere proprii:</strong> Aplicația nu necesită crearea unui cont, nu solicită autentificare și <strong>nu colectează, nu transmite și nu comercializează</strong> datele tale contabile sau personale pe servere proprii ale dezvoltatorului.</li>
       </ul>
       <div class="info-box">
-        <p>🔒 <strong>Confidențialitate locală:</strong> Contabilitatea și documentele dvs. financiare rămân 100% pe telefon. Dezvoltatorul nu are acces la baza de date <code>smartpfa.db</code>.</p>
+        <p>🔒 <strong>Confidențialitate locală:</strong> Contabilitatea și documentele tale financiare rămân 100% pe dispozitiv. Dezvoltatorul nu are acces la baza de date <code>smartpfa.db</code>.</p>
       </div>
     </section>
 
-    <!-- 2. PUBLICITATE, UMP GDPR, APPLE ATT & GOOGLE AD_ID -->
-    <section id="apple-privacy">
-      <h2>2. Publicitate (FREE), Consimțământ GDPR (UMP), Apple ATT &amp; Google AD_ID</h2>
-      <p>La instalare, aplicația pornește în planul gratuit <strong>FREE</strong>, cu reclame Google AdMob neinvazive și acces integral la modulele contabile pentru <strong>1 profil activ la un moment dat</strong>: fie profilul demonstrativ („Popescu Ion PFA”, cu identitatea profilului și clientul unic <code>CLIENT EXEMPLU SRL</code> blocate, dar <strong>documente de test nelimitate</strong>), fie <strong>1 profil PFA real</strong> în limita a <strong>10 documente noi/lună</strong>. Crearea primului profil real șterge automat profilul demonstrativ (cota pornește de la <code>0 / 10</code>), iar restaurarea datelor demonstrative din Setări pe planul FREE șterge profilul real doar după confirmarea explicită a utilizatorului. Puteți activa oricând <strong>Abonamentul PRO</strong> — <strong>Lunar</strong> (<code>smartpfa_pro_monthly</code>) sau <strong>Anual</strong> (<code>smartpfa_pro_annual</code>) — pentru documente nelimitate, profiluri PFA reale nelimitate (care pot coexista și cu profilul demonstrativ restaurat din Setări), actualizări ale parametrilor și regulilor fiscale publicate de dezvoltator și 0 reclame.</p>
+    <!-- 2. PUBLICITATE, CONSIMȚĂMÂNT GDPR & TRANSPARENȚA DATELOR -->
+    <section id="data-transparency">
+      <h2>2. Publicitate (FREE), Consimțământ GDPR &amp; Transparența Datelor</h2>
+      <p>La instalare, aplicația pornește în planul gratuit <strong>FREE</strong>, cu reclame Google AdMob neinvazive și acces integral la modulele contabile pentru <strong>1 profil activ la un moment dat</strong>: fie profilul demonstrativ („Popescu Ion PFA”, cu identitatea profilului și clientul unic <code>CLIENT EXEMPLU SRL</code> blocate, dar <strong>documente de test nelimitate</strong>), fie <strong>1 profil PFA real</strong> în limita a <strong>10 documente noi/lună</strong>. Crearea primului profil real șterge automat profilul demonstrativ (cota pornește de la <code>0 / 10</code>), iar restaurarea datelor demonstrative din Setări pe planul FREE șterge profilul real doar după confirmarea ta explicită. Poți activa oricând <strong>abonamentul PRO lunar</strong> (<code>smartpfa_pro_monthly</code>) pentru documente nelimitate, profiluri PFA reale nelimitate (care pot coexista și cu profilul demonstrativ restaurat din Setări), actualizări ale parametrilor și regulilor fiscale publicate de dezvoltator și 0 reclame.</p>
       <ul>
-        <li><strong>Consimțământ european GDPR (Google UMP / IAB TCF v2):</strong> În Spațiul Economic European, Regatul Unit și Elveția, aplicația solicită consimțământul dumneavoastră prin <strong>Google User Messaging Platform (UMP)</strong> înainte de solicitarea reclamelor. În regiunile reglementate GDPR, butonul <strong>Opțiuni de confidențialitate pentru reclame (GDPR)</strong> este afișat în <strong>Meniu lateral &rarr; Politica de Confidențialitate</strong> și în <strong>Meniu lateral &rarr; Informații Legale</strong>, permițând revizuirea sau retragerea consimțământului oricând.</li>
-        <li><strong>Apple App Tracking Transparency (ATT) &amp; reclame de deschidere neinvazive:</strong> Pe iOS, aplicația solicită explicit permisiunea <code>ATTrackingManager.requestTrackingAuthorization</code> <strong>strict înainte</strong> de inițializarea SDK-ului Google Mobile Ads și resincronizează starea ATT la revenirea în aplicație. Reclamele de deschidere (App Open) sunt suprimate automat la prima lansare, imediat după dialogurile ATT/UMP, dacă ați început deja navigarea ori dacă încărcarea depășește 5 secunde; la revenire din fundal după minimum 30 de secunde poate fi afișată o reclamă preîncărcată (doar în modul FREE). Dacă selectați <em>„Solicită aplicației să nu urmărească”</em> (sau dezactivați urmărirea din <strong>Configurări iOS &rarr; Confidențialitate și securitate &rarr; Urmărire</strong>), aplicația solicită exclusiv <strong>reclame nepersonalizate</strong> (<code>nonPersonalizedAds: true</code>).</li>
-        <li><strong>Identificator de publicitate pe Android (<code>AD_ID</code>):</strong> Pe dispozitivele Android, versiunea FREE utilizează Google Advertising ID exclusiv în conformitate cu acordul GDPR (UMP) obținut anterior; puteți reseta sau șterge oricând identificatorul din <strong>Configurări Android &rarr; Confidențialitate &rarr; Reclame</strong>.</li>
-        <li><strong>Manifest confidențialitate iOS (<code>PrivacyInfo.xcprivacy</code>):</strong> Manifestul aplicației lasă lista <code>NSPrivacyTrackingDomains</code> goală (reclamele și cererile Google Mobile Ads sunt gestionate conform manifestului SDK-ului Google și stării ATT, permițând livrarea reclamelor nepersonalizate atunci când urmărirea este refuzată), conform <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Politicii de confidențialitate Google</a>.</li>
-        <li><strong>Dezactivare totală în Abonamentul PRO:</strong> Pe durata unui abonament activ <code>smartpfa_pro_monthly</code> sau <code>smartpfa_pro_annual</code>, reclamele sunt eliminate complet, iar SDK-ul AdMob nu mai este inițializat.</li>
+        <li><strong>Consimțământ european GDPR (Google UMP / IAB TCF v2):</strong> În Spațiul Economic European, Regatul Unit și Elveția, aplicația îți solicită consimțământul prin <strong>Google User Messaging Platform (UMP)</strong> înainte de solicitarea reclamelor. În regiunile reglementate GDPR, butonul <strong>Opțiuni de confidențialitate pentru reclame (GDPR)</strong> este afișat în <strong>Meniu lateral &rarr; Politica de Confidențialitate</strong> și în <strong>Meniu lateral &rarr; Informații Legale</strong>, permițându-ți să revizuiești sau să retragi consimțământul oricând.</li>
+        <li><strong>Permisiunea de urmărire publicitară:</strong> Acolo unde sistemul de operare al dispozitivului tău prevede o permisiune separată pentru urmărirea publicitară, aplicația o solicită <strong>înainte</strong> de inițializarea SDK-ului Google Mobile Ads. Dacă refuzi urmărirea, aplicația solicită exclusiv <strong>reclame nepersonalizate</strong>.</li>
+        <li><strong>Identificatorul de publicitate al dispozitivului:</strong> În modul FREE, identificatorul de publicitate este utilizat exclusiv în conformitate cu opțiunile tale de consimțământ; îl poți reseta sau dezactiva oricând din setările de confidențialitate ale dispozitivului.</li>
+        <li><strong>Reclame de deschidere neinvazive:</strong> Reclamele de deschidere sunt suprimate automat la prima lansare, imediat după dialogurile de consimțământ, dacă ai început deja navigarea ori dacă încărcarea depășește 5 secunde; la revenirea în aplicație după minimum 30 de secunde poate fi afișată o reclamă preîncărcată (doar în modul FREE).</li>
+        <li><strong>Dezactivare totală în abonamentul PRO:</strong> Pe durata unui abonament PRO activ, reclamele sunt eliminate complet, iar SDK-ul AdMob nu mai este inițializat.</li>
       </ul>
 
-      <h3>Rezumat transparență Apple App Privacy (<code>PrivacyInfo.xcprivacy</code>) &amp; Google Play Data Safety</h3>
+      <h3>Rezumatul datelor procesate</h3>
       <table>
         <thead>
           <tr>
@@ -289,8 +290,8 @@
         </thead>
         <tbody>
           <tr>
-            <td><strong>Identificator dispozitiv (IDFA / Advertising ID)</strong> &amp; <strong>Date publicitare</strong></td>
-            <td>Doar în modul FREE (Google AdMob) — pe iOS cu acord ATT, pe Android cu acord UMP</td>
+            <td><strong>Identificator de publicitate al dispozitivului</strong> &amp; <strong>Date publicitare</strong></td>
+            <td>Doar în modul FREE (Google AdMob), conform consimțământului tău</td>
             <td>Neasociat / Urmărire publicitară doar cu acord explicit</td>
             <td>Publicitate prin terți, măsurare și analiză reclame</td>
           </tr>
@@ -302,41 +303,40 @@
           </tr>
           <tr>
             <td><strong>Istoric achiziții</strong></td>
-            <td>La activarea / restaurarea abonamentelor <code>smartpfa_pro_monthly</code> / <code>smartpfa_pro_annual</code> (StoreKit 2 / Google Play Billing)</td>
+            <td>La activarea / restaurarea abonamentului PRO lunar, prin sistemul de plăți al magazinului oficial de aplicații</td>
             <td>Neasociat / Fără urmărire publicitară</td>
             <td>Gestionare și restaurare abonament PRO</td>
           </tr>
           <tr>
             <td><strong>Date de blocare, performanță și diagnostic</strong></td>
-            <td>Exclusiv diagnostic tehnic Google Mobile Ads SDK (modul FREE). Aplicația nu integrează servicii terțe de raportare automată a erorilor (erorile locale sunt reținute temporar exclusiv în memoria RAM, maxim 20 de intrări, anonimizate automat de chei API și date personale).</td>
+            <td>Exclusiv diagnostic tehnic Google Mobile Ads SDK (modul FREE). Aplicația nu integrează servicii terțe de raportare automată a erorilor (erorile locale sunt reținute temporar exclusiv în memoria RAM, maximum 20 de intrări, anonimizate automat de chei API și date personale).</td>
             <td>Neasociat / Fără urmărire publicitară</td>
             <td>Stabilitate și funcționalitate SDK publicitate (FREE)</td>
           </tr>
           <tr>
             <td><strong>Alte conținuturi ale utilizatorului</strong> &amp; <strong>Asistență clienți</strong></td>
-            <td>Strict voluntar (dacă trimiteți o raportare AI sau formularul <code>#support</code>)</td>
+            <td>Strict voluntar (dacă trimiți o raportare AI sau formularul <code>#support</code>)</td>
             <td>Neasociat / Fără urmărire publicitară</td>
             <td>Moderare siguranță AI &amp; suport tehnic</td>
           </tr>
           <tr>
             <td><strong>Date financiare și contabile</strong> (RJIP, facturi, inventar, CNP, CUI)</td>
-            <td>Stocate exclusiv local pe dispozitiv (SQLite). La acțiunea dvs. explicită, XML-ul facturii se transmite la validatorul ANAF (<code>FACT1</code>), iar sumele agregate RJIP se includ în AI Online doar dacă activați opțiunea dedicată.</td>
+            <td>Stocate exclusiv local pe dispozitiv (SQLite). La acțiunea ta explicită, XML-ul facturii se transmite la validatorul ANAF (<code>FACT1</code>), iar sumele agregate RJIP se includ în AI Online doar dacă activezi opțiunea dedicată.</td>
             <td>Necolectate de dezvoltator / Fără urmărire publicitară</td>
-            <td>Evidență contabilă locală, validare voluntară e-Factura la ANAF și export inițiat manual de utilizator</td>
+            <td>Evidență contabilă locală, validare voluntară e-Factura la ANAF și export inițiat manual de tine</td>
           </tr>
         </tbody>
       </table>
-      <p style="font-size: 13px; color: var(--text-muted);">API-uri sistem iOS declarate cu motiv legitim în <code>PrivacyInfo.xcprivacy</code>: <code>UserDefaults</code> (CA92.1 — preferințe locale), <code>FileTimestamp</code> (C617.1 — afișare/sortare backup și PDF-uri locale), <code>SystemBootTime</code> (35F9.1 — măsurare animații/durate Flutter &amp; SDK) și <code>DiskSpace</code> (E174.1 — verificare spațiu liber înainte de export SQLite/PDF).</p>
     </section>
 
-    <!-- 3. ABONAMENTE & ACHIZIȚII ÎN APLICAȚIE -->
+    <!-- 3. ABONAMENT PRO & ACHIZIȚII ÎN APLICAȚIE -->
     <section>
-      <h2>3. Abonamente PRO &amp; Achiziții în Aplicație (Apple App Store / Google Play Billing)</h2>
-      <p>SmartPFA Lite oferă abonamente opționale auto-reînnoibile — <strong>Lunar</strong> (<code>smartpfa_pro_monthly</code>) și <strong>Anual</strong> (<code>smartpfa_pro_annual</code>) — cu eventuală perioadă de probă gratuită configurată în magazin:</p>
+      <h2>3. Abonamentul PRO &amp; Achiziții în Aplicație</h2>
+      <p>SmartPFA Lite oferă un abonament opțional <strong>PRO lunar</strong>, cu reînnoire automată (<code>smartpfa_pro_monthly</code>), cu eventuală perioadă de probă gratuită configurată în magazin:</p>
       <ul>
-        <li><strong>Procesare securizată &amp; sincronizare silențioasă:</strong> Plățile sunt procesate exclusiv prin <strong>Apple App Store (StoreKit 2 pe iOS 15+)</strong> și <strong>Google Play Billing</strong>. Starea abonamentului activ este sincronizată silențios la pornire cu magazinul platformei (cu o fereastră de grație offline de 24 de ore după expirare pentru utilizare fără internet). SmartPFA Lite nu colectează și nu are acces la datele cardului bancar.</li>
-        <li><strong>Reînnoire automată &amp; anulare:</strong> Abonamentul se reînnoiește automat cu excepția cazului în care este anulat cu cel puțin 24 de ore înainte de sfârșitul perioadei curente din configurările contului Apple ID sau Google Play. Detalii complete sunt disponibile în <a href="terms.html#subscriptions">Termenii de Utilizare (EULA)</a>.</li>
-        <li><strong>Restaurare Achiziții:</strong> Un abonament activ rămâne asociat contului dvs. oficial din Apple App Store sau Google Play și poate fi restaurat oricând (după reinstalare sau pe alt dispozitiv cu același cont) din <strong>Meniu lateral (sau bara laterală pe tabletă) &rarr; eticheta FREE / PRO &rarr; Restaurează achizițiile</strong> sau din <strong>Meniu lateral &rarr; Informații Legale &rarr; Abonament PRO / Restaurare achiziții</strong>.</li>
+        <li><strong>Procesare securizată &amp; sincronizare silențioasă:</strong> Plățile sunt procesate exclusiv prin sistemul de plăți al magazinului oficial de aplicații din care ai instalat aplicația. Starea abonamentului activ este sincronizată silențios la pornire cu magazinul (cu o fereastră de grație offline de 24 de ore după expirare pentru utilizare fără internet). SmartPFA Lite nu colectează și nu are acces la datele cardului tău bancar.</li>
+        <li><strong>Reînnoire automată &amp; anulare:</strong> Abonamentul se reînnoiește automat la sfârșitul fiecărei luni, cu excepția cazului în care este anulat cu cel puțin 24 de ore înainte de sfârșitul perioadei curente, din setările contului tău din magazinul de aplicații. Detalii complete sunt disponibile în <a href="terms.html#subscriptions">Termenii de Utilizare (EULA)</a>.</li>
+        <li><strong>Restaurare achiziții:</strong> Un abonament activ rămâne asociat contului tău din magazinul oficial de aplicații și poate fi restaurat oricând (după reinstalare sau pe alt dispozitiv cu același cont) din <strong>Meniu lateral (sau bara laterală pe tabletă) &rarr; eticheta FREE / PRO &rarr; Restaurează achizițiile</strong> sau din <strong>Meniu lateral &rarr; Informații Legale &rarr; Abonament PRO / Restaurare achiziții</strong>.</li>
       </ul>
     </section>
 
@@ -344,9 +344,9 @@
     <section>
       <h2>4. Asistent Fiscal AI (Offline vs. Online BYOK) &amp; Moderare Siguranță</h2>
       <ul>
-        <li><strong>Mod Offline (implicit, 0 internet):</strong> Motorul fiscal integrat răspunde 100% local pe dispozitiv la întrebări privind deductibilitatea RJIP, plafoanele CAS/CASS (anii fiscali 2024–2030), simulările directe de taxe pe venit/cheltuieli, sinteza RJIP locală, e-Factura și D212, fără a transmite date în exterior.</li>
-        <li><strong>Mod Online opțional (BYOK — cu cheie API proprie):</strong> Dacă alegeți să introduceți propria cheie API (<strong>Google Gemini</strong> sau <strong>OpenAI</strong>), cheia este stocată exclusiv criptat pe telefon (în <strong>Apple iOS Keychain</strong> / <strong>Android Keystore</strong>). Înainte de orice transmitere către furnizorul AI ales, aplicația solicită <strong>consimțământul dumneavoastră explicit</strong> (care poate fi revocat oricând prin <em>„Revocă consimțământul AI Online”</em> din setările AI). Identificatorii personali (nume PFA, CNP, CUI, IBAN, e-mail, telefon) și sumele financiare sunt anonimizate automat atât în întrebarea curentă, cât și în istoricul recent de conversație (ultimele 8 mesaje) înainte de expediere; implicit se transmite doar întrebarea anonimizată și regimul fiscal (cod CAEN, statut TVA, scutiri), fără sume financiare, decât dacă activați explicit opțiunea <em>„Include sumele agregate RJIP în întrebările Online”</em>. Cererile sunt expediate direct din telefon către <code>generativelanguage.googleapis.com</code> (Google LLC) sau <code>api.openai.com</code> (OpenAI OpCo LLC), fără servere intermediare ale dezvoltatorului.</li>
-        <li><strong>Raportare voluntară a răspunsurilor AI (Web3Forms):</strong> Fiecare răspuns AI include butonul <em>„Raportează”</em>. Atât stocarea locală a raportării, cât și transmiterea ei criptată HTTPS prin <strong>Web3Forms</strong> (exclusiv dacă apăsați explicit <strong>Raportează &rarr; Trimite</strong>, cu protecție antispam de 10 secunde) anonimizează automat numele PFA, CNP, CUI, IBAN, e-mail, telefon și sumele atât din fragmentul AI, cât și din detaliile introduse, transmițând doar motivul selectat, detaliile anonimizate, fragmentul AI anonimizat, furnizorul/modelul activ și versiunea aplicației pentru îmbunătățirea calității și siguranței răspunsurilor.</li>
+        <li><strong>Mod Offline (implicit, fără internet):</strong> Motorul fiscal integrat răspunde 100% local pe dispozitiv la întrebări privind deductibilitatea RJIP, plafoanele CAS/CASS (anii fiscali 2024–2030), simulările directe de taxe pe venit/cheltuieli, sinteza RJIP locală, e-Factura și D212, fără a transmite date în exterior.</li>
+        <li><strong>Mod Online opțional (BYOK — cu cheie API proprie):</strong> Dacă alegi să introduci propria cheie API (<strong>Google Gemini</strong> sau <strong>OpenAI</strong>), cheia este stocată exclusiv criptat pe dispozitiv, în spațiul de stocare securizat al sistemului de operare. Înainte de orice transmitere către furnizorul AI ales, aplicația îți solicită <strong>consimțământul explicit</strong> (pe care îl poți revoca oricând prin <em>„Revocă consimțământul AI Online”</em> din setările AI). Identificatorii personali (nume PFA, CNP, CUI, IBAN, e-mail, telefon) și sumele financiare sunt anonimizate automat atât în întrebarea curentă, cât și în istoricul recent de conversație (ultimele 8 mesaje) înainte de expediere; implicit se transmit doar întrebarea anonimizată și regimul fiscal (cod CAEN, statut TVA, scutiri), fără sume financiare, cu excepția cazului în care activezi explicit opțiunea <em>„Include sumele agregate RJIP în întrebările Online”</em>. Cererile sunt expediate direct de pe dispozitiv către <code>generativelanguage.googleapis.com</code> (Google LLC) sau <code>api.openai.com</code> (OpenAI OpCo LLC), fără servere intermediare ale dezvoltatorului.</li>
+        <li><strong>Raportare voluntară a răspunsurilor AI (Web3Forms):</strong> Fiecare răspuns AI include butonul <em>„Raportează”</em>. Atât stocarea locală a raportării, cât și transmiterea ei criptată HTTPS prin <strong>Web3Forms</strong> (exclusiv dacă apeși explicit <strong>Raportează &rarr; Trimite</strong>, cu protecție antispam de 10 secunde) anonimizează automat numele PFA, CNP, CUI, IBAN, e-mail, telefon și sumele atât din fragmentul AI, cât și din detaliile introduse, transmițând doar motivul selectat, detaliile anonimizate, fragmentul AI anonimizat, furnizorul/modelul activ și versiunea aplicației, pentru îmbunătățirea calității și siguranței răspunsurilor.</li>
       </ul>
     </section>
 
@@ -354,9 +354,9 @@
     <section>
       <h2>5. Interogări Publice ANAF / BNR, API-uri Terțe &amp; Neafiliere Oficială</h2>
       <ul>
-        <li><strong>Servicii publice oficiale (la acțiunea explicită a utilizatorului):</strong> Doar la solicitarea dumneavoastră (căutare CUI profil/client, preluare curs oficial BNR pentru facturi în valută sau validare tehnică XML RO e-Factura), aplicația comunică direct prin conexiune criptată TLS/HTTPS cu portalurile oficiale ale statului: <a href="https://www.anaf.ro" target="_blank" rel="noopener">ANAF</a> (<code>webservicesp.anaf.ro</code> — interogare date fiscale CUI v9 și validare XML <code>FACT1</code>), <a href="https://www.bnr.ro" target="_blank" rel="noopener">Banca Națională a României</a> (<code>curs.bnr.ro</code> — curs oficial) și legislația publicată de <a href="https://mfinante.gov.ro" target="_blank" rel="noopener">Ministerul Finanțelor</a>.</li>
+        <li><strong>Servicii publice oficiale (la acțiunea ta explicită):</strong> Doar la solicitarea ta (căutare CUI profil/client, preluare curs oficial BNR pentru facturi în valută sau validare tehnică XML RO e-Factura), aplicația comunică direct prin conexiune criptată TLS/HTTPS cu portalurile oficiale ale statului: <a href="https://www.anaf.ro" target="_blank" rel="noopener">ANAF</a> (<code>webservicesp.anaf.ro</code> — interogare date fiscale CUI v9 și validare XML <code>FACT1</code>), <a href="https://www.bnr.ro" target="_blank" rel="noopener">Banca Națională a României</a> (<code>curs.bnr.ro</code> — curs oficial) și legislația publicată de <a href="https://mfinante.gov.ro" target="_blank" rel="noopener">Ministerul Finanțelor</a>.</li>
         <li><strong>Servicii terțe opționale de completare adresă / Reg. Com.:</strong> La căutarea CUI sau a adresei, aplicația poate interoga direct API-urile terțe independente <code>cuiscan.ro</code> (date publice ONRC — Nr. Reg. Com., CAEN și sediu) și <code>codul-postal.ro</code> (deducere cod poștal din localitate și stradă).</li>
-        <li><strong>Documentație legislativă și tehnică de referință:</strong> Regulile fiscale, modelele de registre și formatele XML implementate în aplicație se bazează pe surse publice oficiale: <a href="https://legislatie.just.ro" target="_blank" rel="noopener">Portalul Legislativ (legislatie.just.ro)</a> (Codul Fiscal — Legea nr. 227/2015 actualizată 2023–2026 inclusiv OUG nr. 8/2026, Legea nr. 36/2023), <a href="https://mfinante.gov.ro" target="_blank" rel="noopener">Ministerul Finanțelor</a> (OMFP nr. 170/2015 privind contabilitatea în partidă simplă), <a href="https://mfinante.gov.ro/ro/web/efactura/informatii-tehnice" target="_blank" rel="noopener">RO e-Factura — Informații tehnice</a> (OUG nr. 120/2021, specificații UBL 2.1 / CIUS-RO 1.0.1), <a href="https://www.anaf.ro" target="_blank" rel="noopener">ANAF</a> (Declarația Unică D212, OPANAF nr. 3254/2017 — RFE, jurnale TVA D300, servicii web publice CUI v9 și validator XML FACT1), <a href="https://www.bnr.ro" target="_blank" rel="noopener">BNR</a> (cursuri valutare oficiale, Art. 290 alin. 2 Cod Fiscal) și <a href="https://www.onrc.ro" target="_blank" rel="noopener">ONRC</a> (Registrul Comerțului și clasificarea CAEN).</li>
+        <li><strong>Documentație legislativă și tehnică de referință:</strong> Regulile fiscale, modelele de registre și formatele XML implementate în aplicație se bazează pe surse publice oficiale: <a href="https://legislatie.just.ro" target="_blank" rel="noopener">Portalul Legislativ (legislatie.just.ro)</a> (Codul Fiscal — Legea nr. 227/2015 actualizată prin Legea nr. 296/2023, OUG nr. 115/2023, OUG nr. 128/2024, Legea nr. 141/2025, OG nr. 22/2025, Legea nr. 239/2025, OUG nr. 89/2025 și OUG nr. 8/2026; Legea nr. 36/2023), <a href="https://mfinante.gov.ro" target="_blank" rel="noopener">Ministerul Finanțelor</a> (OMFP nr. 170/2015 privind contabilitatea în partidă simplă), <a href="https://mfinante.gov.ro/ro/web/efactura/informatii-tehnice" target="_blank" rel="noopener">RO e-Factura — Informații tehnice</a> (OUG nr. 120/2021, specificații UBL 2.1 / CIUS-RO 1.0.1), <a href="https://www.anaf.ro" target="_blank" rel="noopener">ANAF</a> (Declarația Unică D212, OPANAF nr. 3254/2017 — RFE, jurnale TVA D300, servicii web publice CUI v9 și validator XML FACT1), <a href="https://www.bnr.ro" target="_blank" rel="noopener">BNR</a> (cursuri valutare oficiale, Art. 290 alin. 2 Cod Fiscal) și <a href="https://www.onrc.ro" target="_blank" rel="noopener">ONRC</a> (Registrul Comerțului și clasificarea CAEN).</li>
         <li><strong>Neafiliere oficială:</strong> SmartPFA Lite este un proiect software independent și <strong>nu este afiliat, aprobat, sponsorizat sau susținut</strong> de Agenția Națională de Administrare Fiscală (ANAF), Ministerul Finanțelor, Oficiul Național al Registrului Comerțului (ONRC) sau Banca Națională a României (BNR).</li>
       </ul>
     </section>
@@ -365,13 +365,13 @@
     <section id="terms">
       <h2>6. Termeni de Utilizare (EULA) &amp; Responsabilitate Fiscală</h2>
       <div class="warning-box">
-        <p><strong>Avertisment Important:</strong> SmartPFA Lite este un instrument independent de contabilitate de buzunar, destinat evidenței individuale și orientative în partidă simplă (sistem real) pentru PFA fără angajați — nu un birou de contabilitate — proiectat pe baza regulilor Codului Fiscal din România (Legea nr. 227/2015 actualizată prin Legea nr. 296/2023, OUG nr. 115/2023, OUG nr. 128/2024, Legea nr. 141/2025, OG nr. 22/2025, Legea nr. 239/2025, OUG nr. 89/2025 și OUG nr. 8/2026) și OMFP nr. 170/2015. Consultați și <a href="terms.html">Termenii de Utilizare compleți (EULA)</a>.</p>
+        <p><strong>Avertisment important:</strong> SmartPFA Lite este un instrument independent de contabilitate de buzunar pentru evidența individuală și orientativă a PFA — nu un birou de contabilitate — destinat <strong>PFA fără angajați, sistem real / partidă simplă OMFP nr. 170/2015, neplătitor și plătitor de TVA, fără normă de venit și fără registru-inventar în partidă dublă</strong>, proiectat pe baza regulilor Codului Fiscal din România (Legea nr. 227/2015, cu actualizările 2023–2026) și OMFP nr. 170/2015. Consultă și <a href="terms.html">Termenii de Utilizare compleți (EULA)</a>.</p>
       </div>
       <ul>
         <li><strong>Fără consultanță fiscală oficială:</strong> Aplicația nu constituie și nu înlocuiește serviciile unui birou de contabilitate, ale unui expert contabil (CECCAR) sau ale unui consultant fiscal autorizat (CCF).</li>
-        <li><strong>Responsabilitatea utilizatorului:</strong> Utilizatorul este responsabil pentru exactitatea datelor înregistrate, verificarea plafoanelor legale aplicabile și validarea finală a Declarației Unice (D212) și a facturilor RO e-Factura transmise în SPV.</li>
+        <li><strong>Responsabilitatea ta:</strong> Ești responsabil pentru exactitatea datelor înregistrate, verificarea plafoanelor legale aplicabile și validarea finală a Declarației Unice (D212) și a facturilor RO e-Factura transmise în SPV.</li>
         <li><strong>Limitare Asistent AI:</strong> Răspunsurile Asistentului AI au caracter orientativ; în caz de divergență, textul oficial al Codului Fiscal și normele ANAF prevalează întotdeauna.</li>
-        <li><strong>Furnizare „ca atare” &amp; limitarea răspunderii:</strong> Aplicația este dezvoltată de un dezvoltator independent (DMȘ) și este oferită „ca atare” (în forma existentă), fără răspundere pentru amenzi, dobânzi, penalități fiscale sau daune indirecte; răspunderea cumulată este plafonată, în măsura permisă de legea aplicabilă, la valoarea abonamentului plătit efectiv în ultimele 12 luni (detalii în <a href="terms.html#liability">Secțiunea 6 din Termenii de Utilizare</a>).</li>
+        <li><strong>Furnizare „ca atare” &amp; limitarea răspunderii:</strong> Aplicația este dezvoltată de un dezvoltator independent (DMȘ) și este oferită „ca atare” (în forma existentă), fără răspundere pentru amenzi, dobânzi, penalități fiscale sau daune indirecte; răspunderea cumulată este plafonată, în măsura permisă de legea aplicabilă, la valoarea abonamentului plătit efectiv de tine în ultimele 12 luni (detalii în <a href="terms.html#liability">Secțiunea 6 din Termenii de Utilizare</a>).</li>
         <li><strong>Proprietate intelectuală:</strong> Denumirea SmartPFA Lite, interfața, codul sursă și calculatoarele fiscale aparțin dezvoltatorului (DMȘ).</li>
       </ul>
     </section>
@@ -380,13 +380,13 @@
     <section id="support">
       <h2>7. Ștergerea Datelor &amp; Contact / Suport Tehnic</h2>
       <ul>
-        <li><strong>Export &amp; Portabilitate:</strong> Puteți exporta oricând integral datele dumneavoastră în formate deschise: copie de siguranță SQLite necriptată (<code>.db</code>), documente PDF (generate 100% offline cu diacritice), Excel/CSV, JSON (sinteză structurată D212) și XML UBL 2.1 (RO e-Factura).</li>
-        <li><strong>Ștergere definitivă:</strong> Deoarece aplicația nu are conturi pe servere externe, puteți șterge instantaneu și ireversibil 100% din datele locale — inclusiv baza de date SQLite, copiile locale <code>.db</code>, fișierele temporare exportate, suprascrierile fiscale locale și cheile API BYOK criptate (fără a afecta un abonament activ din Apple App Store / Google Play) — din <strong>Setări &rarr; Resetează Datele Aplicației</strong> (cu dublă confirmare) sau prin dezinstalarea aplicației de pe dispozitiv. De asemenea, datele demonstrative preîncărcate sunt șterse automat la crearea primului profil PFA real, iar reîncărcarea datelor de test prin <strong>Setări &rarr; Încarcă date demonstrative</strong> pe planul FREE solicită confirmarea explicită înainte de a șterge un profil real existent.</li>
-        <li><strong>Drepturile persoanelor vizate &amp; autoritatea de supraveghere (GDPR Art. 77):</strong> Aveți dreptul de acces, rectificare, portabilitate, ștergere și retragere a consimțământului direct în aplicație, precum și dreptul de a depune o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (<a href="https://www.dataprotection.ro" target="_blank" rel="noopener">ANSPDCP — dataprotection.ro</a>).</li>
+        <li><strong>Export &amp; portabilitate:</strong> Poți exporta oricând integral datele tale în formate deschise: copie de siguranță SQLite necriptată (<code>.db</code>), documente PDF (generate 100% offline, cu diacritice), Excel/CSV, JSON (sinteză structurată D212) și XML UBL 2.1 (RO e-Factura).</li>
+        <li><strong>Ștergere definitivă:</strong> Deoarece aplicația nu are conturi pe servere externe, poți șterge instantaneu și ireversibil 100% din datele locale — inclusiv baza de date SQLite, copiile locale <code>.db</code>, fișierele temporare exportate, suprascrierile fiscale locale și cheile API BYOK criptate (fără a afecta un abonament activ din magazinul de aplicații) — din <strong>Setări &rarr; Resetează Datele Aplicației</strong> (cu dublă confirmare) sau prin dezinstalarea aplicației de pe dispozitiv. De asemenea, datele demonstrative preîncărcate sunt șterse automat la crearea primului profil PFA real, iar reîncărcarea datelor de test prin <strong>Setări &rarr; Încarcă date demonstrative</strong> pe planul FREE îți solicită confirmarea explicită înainte de a șterge un profil real existent.</li>
+        <li><strong>Drepturile tale &amp; autoritatea de supraveghere (GDPR Art. 77):</strong> Ai dreptul de acces, rectificare, portabilitate, ștergere și retragere a consimțământului direct în aplicație, precum și dreptul de a depune o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (<a href="https://www.dataprotection.ro" target="_blank" rel="noopener">ANSPDCP — dataprotection.ro</a>).</li>
       </ul>
 
       <h3>Formular Public de Suport Tehnic (fără autentificare)</h3>
-      <p>Pentru asistență tehnică, întrebări privind abonamentele PRO (<code>smartpfa_pro_monthly</code> / <code>smartpfa_pro_annual</code>), sesizări GDPR sau sugestii legislative, trimiteți-ne direct un mesaj prin formularul de mai jos:</p>
+      <p>Pentru asistență tehnică, întrebări privind abonamentul PRO, sesizări GDPR sau sugestii legislative, trimite-ne direct un mesaj prin formularul de mai jos:</p>
 
       <form id="supportForm" class="support-form" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="0450b78f-7597-42a0-bdc3-29fe0618b2fe">
@@ -398,24 +398,24 @@
         <select id="support-topic" name="topic">
           <option value="Suport tehnic general">Suport tehnic general</option>
           <option value="Restaurare și gestionare abonament PRO">Restaurare și gestionare abonament PRO</option>
-          <option value="Confidențialitate, GDPR &amp; ATT">Confidențialitate, GDPR &amp; ATT</option>
+          <option value="Confidențialitate &amp; GDPR">Confidențialitate &amp; GDPR</option>
           <option value="Facturare, e-Factura &amp; Calcul taxe">Facturare, e-Factura &amp; Calcul taxe</option>
           <option value="Sugestie sau raportare eroare">Sugestie sau raportare eroare</option>
         </select>
 
         <label for="support-name">Nume (opțional)</label>
-        <input id="support-name" type="text" name="name" placeholder="Numele dvs. (opțional)">
+        <input id="support-name" type="text" name="name" placeholder="Numele tău (opțional)">
 
         <label for="support-email">E-mail pentru răspuns *</label>
-        <input id="support-email" type="email" name="email" required placeholder="Adresa dvs. de e-mail pentru răspuns">
+        <input id="support-email" type="email" name="email" required placeholder="Adresa ta de e-mail pentru răspuns">
 
         <label for="support-message">Mesaj *</label>
-        <textarea id="support-message" name="message" rows="4" required placeholder="Descrieți întrebarea, modelul dispozitivului sau problema întâmpinată..."></textarea>
+        <textarea id="support-message" name="message" rows="4" required placeholder="Descrie întrebarea, modelul dispozitivului sau problema întâmpinată..."></textarea>
 
         <button id="supportSubmitBtn" type="submit">Trimite mesaj de suport</button>
         <div id="supportFormStatus" class="form-status" role="status" aria-live="polite"></div>
       </form>
-      <p style="font-size: 13px; color: var(--text-muted); margin-top: 12px;">Adresa de e-mail introdusă voluntar în formularul web de suport de mai sus este transmisă prin Web3Forms și folosită exclusiv pentru a vă răspunde solicitării.</p>
+      <p style="font-size: 13px; color: var(--text-muted); margin-top: 12px;">Adresa de e-mail introdusă voluntar în formularul web de suport de mai sus este transmisă prin Web3Forms și folosită exclusiv pentru a-ți răspunde la solicitare.</p>
     </section>
 
     <footer>
@@ -450,16 +450,16 @@
           .then(function (data) {
             if (data && data.success) {
               statusEl.className = 'form-status success';
-              statusEl.textContent = 'Mesajul a fost trimis cu succes! Vă vom răspunde în cel mai scurt timp la adresa de e-mail indicată.';
+              statusEl.textContent = 'Mesajul a fost trimis cu succes! Îți vom răspunde în cel mai scurt timp la adresa de e-mail indicată.';
               form.reset();
             } else {
               statusEl.className = 'form-status error';
-              statusEl.textContent = 'Nu s-a putut trimite mesajul. Vă rugăm să verificați conexiunea și să încercați din nou.';
+              statusEl.textContent = 'Nu s-a putut trimite mesajul. Verifică conexiunea și încearcă din nou.';
             }
           })
           .catch(function () {
             statusEl.className = 'form-status error';
-            statusEl.textContent = 'Eroare de rețea la trimiterea formularului. Încercați din nou peste câteva momente.';
+            statusEl.textContent = 'Eroare de rețea la trimiterea formularului. Încearcă din nou peste câteva momente.';
           })
           .finally(function () {
             submitBtn.disabled = false;
