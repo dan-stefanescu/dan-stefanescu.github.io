@@ -68,6 +68,14 @@
       border-radius: 6px;
       border: 1px solid var(--border);
     }
+    .links-nav a.active {
+      background: rgba(56, 189, 248, 0.16);
+      border-color: var(--primary);
+      color: #ffffff;
+      font-weight: 600;
+      pointer-events: none;
+      cursor: default;
+    }
     section {
       background-color: var(--card-bg);
       border-radius: 12px;
@@ -160,9 +168,9 @@
         <strong>Ultima actualizare:</strong> Decembrie 2026
       </div>
       <div class="links-nav">
-        <a href="index.html">Acasă</a>
         <a href="privacy.html">Politica de Confidențialitate</a>
-        <a href="terms.html">Termeni de Utilizare</a>
+        <a href="terms.html" class="active" aria-current="page">Termeni de Utilizare (EULA)</a>
+        <a href="privacy.html#data-transparency">Transparența Datelor &amp; Publicitate</a>
         <a href="privacy.html#support">Asistență &amp; Suport</a>
       </div>
     </header>
